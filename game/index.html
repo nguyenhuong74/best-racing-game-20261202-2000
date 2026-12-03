@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kestrel Bay Grand Prix — a 3-lap circuit racer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="800" aria-label="Kestrel Bay Grand Prix racing game"></canvas>
+  <nav id="controls" aria-label="Race controls">
+    <button id="btn-start" type="button">Start race</button>
+    <button id="btn-pause" type="button">Pause</button>
+    <button id="btn-restart" type="button">Restart</button>
+    <button id="btn-mute" type="button">Mute</button>
+  </nav>
+  <p id="hint">Drive with WASD or the arrow keys, handbrake-drift with SPACE, or hold the mouse on the track to steer. P pauses, R restarts, M mutes.</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
